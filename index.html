@@ -84,9 +84,20 @@
               <dt>開発の進め方</dt>
               <dd>コードの大部分は生成AIを活用して作成。要件の整理、出力の確認・修正、店舗での動作確認を自分で行った</dd>
               <dt>工夫した点</dt>
-              <dd><span class="todo">あとで記入(例:注文画面の分かりやすさ、混雑時の動作など)</span></dd>
+              <dd>
+                お店の外から注文やいたずらができないよう、アクセス制限を設けました。お客さんは席ごとのQRコードからしか注文できず、飲み放題の時間が過ぎると自動で注文を受け付けなくなります。QRコードは管理者が無効にすることもできます。<br>
+                店員用のキッチン画面・管理者画面はPINでログインする方式にし、お客さんからは開けないようにしました。
+              </dd>
               <dt>技術</dt>
-              <dd class="tags"><span class="todo">使用技術をあとで記入</span></dd>
+              <dd class="tags">
+                <span class="tag">TypeScript</span>
+                <span class="tag">React</span>
+                <span class="tag">Vite</span>
+                <span class="tag">Node.js / Express</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Kysely</span>
+                <span class="tag">Socket.io</span>
+              </dd>
             </dl>
           </div>
         </article>
